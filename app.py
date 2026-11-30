@@ -1,1 +1,1 @@
-print("Login successful")
+print("Registration System")
